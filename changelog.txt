@@ -1,3 +1,10 @@
+2026-12-13 - Version 6.6.5
+- Improved: Time Stats - SYS. BATTERY reset to zero improvement
+- Fix: Delay feedback could be lost after saving the song
+- Fix: Instrument Pool - Clearing instruments could leave the MIDI mappings
+- Fix: Sample Editor - Saving a fresh recording with a slice selected could distort the audio
+- Fix: Macrosynth PLUCKED could bring back old notes when retriggered after OFF
+
 2026-11-08 - Version 6.6.4 A
 - Fix: Model:02 - Certain units / SD cards could cause slow startup
 - Fix: Theme - Default themes were recreated when the Themes folder already existed
